@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidefall — a fishing day on Tidefall Bay</title>
+<style>
+  /* The whole game is painted on one canvas; the page only fills the window with it. */
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #041014; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tidefall: a fishing game. Cast into Tidefall Bay with the mouse or Space, watch the float for a bite, set the hook, and read the fight at the end of the line. Land what you hook, log it in the journal, and sell it at the Dock Shack."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
